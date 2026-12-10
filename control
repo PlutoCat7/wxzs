@@ -1,0 +1,9 @@
+Package: com.wxzs.tweak
+Name: WXZS
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: WeChat helper tweak (clean-room reimplementation, work in progress)
+Maintainer: wxzs
+Author: wxzs
+Section: Tweaks
+Depends: firmware (>= 14.0)
